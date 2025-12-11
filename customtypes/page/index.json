@@ -1,0 +1,109 @@
+{
+  "format": "page",
+  "id": "page",
+  "label": "Page",
+  "repeatable": true,
+  "status": true,
+  "json": {
+    "Main": {
+      "uid": {
+        "type": "UID",
+        "config": {
+          "label": "community-form"
+        }
+      },
+      "slices": {
+        "type": "Slices",
+        "fieldset": "Slice Zone",
+        "config": {
+          "choices": {
+            "membership_form": {
+              "type": "SharedSlice"
+            },
+            "featured_articles_grid_2": {
+              "type": "SharedSlice"
+            },
+            "rich_content": {
+              "type": "SharedSlice"
+            },
+            "blog_post": {
+              "type": "SharedSlice"
+            },
+            "newsletter_optin": {
+              "type": "SharedSlice"
+            },
+            "featured_articles_grid": {
+              "type": "SharedSlice"
+            },
+            "media_feed_and_leaderboard": {
+              "type": "SharedSlice"
+            },
+            "news_highlight_split": {
+              "type": "SharedSlice"
+            },
+            "news_feed_highlighted": {
+              "type": "SharedSlice"
+            },
+            "spacer": {
+              "type": "SharedSlice"
+            },
+            "contact_form_image_side": {
+              "type": "SharedSlice"
+            },
+            "feature_banner_highlighted_cta": {
+              "type": "SharedSlice"
+            },
+            "gallery_with_highlighted_quote": {
+              "type": "SharedSlice"
+            },
+            "testimonial_card": {
+              "type": "SharedSlice"
+            },
+            "hero_banner": {
+              "type": "SharedSlice"
+            },
+            "testimonial_highlight": {
+              "type": "SharedSlice"
+            },
+            "icon_cards_with_team": {
+              "type": "SharedSlice"
+            },
+            "cta_image_card": {
+              "type": "SharedSlice"
+            },
+            "hero_with_navbar": {
+              "type": "SharedSlice"
+            }
+          }
+        }
+      }
+    },
+    "SEO & Metadata": {
+      "meta_title": {
+        "config": {
+          "label": "Meta Title",
+          "placeholder": "A title of the page used for social media and search engines"
+        },
+        "type": "Text"
+      },
+      "meta_description": {
+        "config": {
+          "label": "Meta Description",
+          "placeholder": "A brief summary of the page"
+        },
+        "type": "Text"
+      },
+      "meta_image": {
+        "config": {
+          "constraint": {
+            "height": 1260,
+            "width": 2400
+          },
+          "label": "Meta Image",
+          "thumbnails": []
+        },
+        "type": "Image"
+      }
+    }
+  }
+}
