@@ -26,7 +26,7 @@ const CategoryCardsGrid: FC<CategoryCardsGridProps> = ({ slice }) => {
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
           <div className="max-w-xl">
-            <div className="text-4xl md:text-6xl font-bold text-black mb-6 -mt-20 tracking-tight">
+            <div className="text-4xl -mt-14 md:text-6xl font-bold text-black xl:mb-6 xl:-mt-20 tracking-tight">
               <PrismicRichText field={slice.primary.category} />
             </div>
             <div className="text-black xl:text-medium md:text-lg font-medium xl:w-130">

@@ -69,12 +69,12 @@ const MediaHighlightCard: FC<MediaHighlightCardProps> = ({ slice }) => {
 
                 {/* Highlight Box */}
                 <div
-                  className="relative w-[338px] h-[284px] gap-10 aspect-square md:aspect-auto md:h-[300px] rounded-4xl p-6 flex flex-col justify-center"
+                  className="relative xl:w-[338px] xl:h-[284px] gap-10 aspect-square md:aspect-auto md:h-[300px] rounded-4xl p-6 flex flex-col justify-center"
                   style={{
                     backgroundColor: slice.primary.highlight_box_color || "#C8FF00",
                   }}
                 >
-                  <div className="text-2xl w-[271px] h-[81px] font-bold xl:text-4xl text-black mb-3 leading-none">
+                  <div className="text-2xl xl:w-[271px] xl:h-[81px] font-bold xl:text-4xl text-black mb-3 leading-none">
                     <PrismicRichText field={slice.primary.box_heading} />
                   </div>
                   <div className="text-base xl:font-medium xl:w-[240px] xl:h-[96px] xl:text-medium text-black xl:leading-tight">

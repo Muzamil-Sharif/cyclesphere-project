@@ -26,12 +26,12 @@ const FeatureCardGrid: FC<FeatureCardGridProps> = ({ slice }) => {
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
           <div className="max-w-xl">
-            <div className="text-4xl md:text-6xl w-[400px] font-bold text-black mb-6 tracking-tight leading-[1.1]">
+            <div className="text-4xl md:text-6xl w-full max-w-[400px] font-bold text-black mb-6 tracking-tight leading-[1.1]">
               <PrismicRichText field={slice.primary.header_title} />
             </div>
           </div>
           <div className="flex flex-col items-start my-8 md:items-end gap-6 max-w-sm">
-            <div className="text-black w-[240px] h-[96px] -mx-6 text-[18px] font-medium leading-[1.31]">
+            <div className="text-black sm:mx-10 w-full max-w-[240px] h-auto min-h-[96px] xl:-mx-6 text-[18px] font-medium leading-[1.31]">
               <PrismicRichText field={slice.primary.header_description} />
             </div>
             <PrismicNextLink
@@ -99,7 +99,7 @@ const FeatureCardGrid: FC<FeatureCardGridProps> = ({ slice }) => {
                       <PrismicRichText field={item.title} />
                     </div>
 
-                    <div className={`text-2xl font-semibold ${subTextColor} w-[417px] min-h-[200px]`}>
+                    <div className={`text-xl sm:text-base md:text-2xl font-semibold ${subTextColor} w-full max-w-[417px] min-h-[200px] wrap-break-words`}>
                       <PrismicRichText field={item.subtitle} />
                     </div>
 
@@ -118,11 +118,11 @@ const FeatureCardGrid: FC<FeatureCardGridProps> = ({ slice }) => {
 
                     {/* Title and Subtitle Group */}
                     <div className="flex flex-col gap-1">
-                      <div className={`text-[50px] font-bold ${textColor} tracking-tight leading-[0.94] w-[211px]`}>
+                      <div className={`text-[50px] font-bold ${textColor} tracking-tight leading-[0.94] w-full max-w-[211px]`}>
                         <PrismicRichText field={item.title} />
                       </div>
 
-                      <div className={`${index === 1 ? "text-[20px] leading-[1.31] w-[241px]" : "text-[30px] leading-[0.89] w-[271px]"} font-bold ${textColor} my-2`}>
+                      <div className={`${index === 1 ? "text-[20px] leading-[1.31] w-full max-w-[241px]" : "text-[30px] leading-[0.89] w-full max-w-[271px]"} font-bold ${textColor} my-2`}>
                         <PrismicRichText field={item.subtitle} />
                       </div>
                     </div>

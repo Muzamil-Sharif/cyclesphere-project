@@ -24,17 +24,17 @@ const Section2: FC<Section2Props> = ({ slice }) => {
       <div className="max-w-[1440px] mx-auto relative flex flex-col lg:block items-center justify-center h-full xl:mb-70 xl:mt-60">
 
         {/* Left Image */}
-        <div className="w-full max-w-sm lg:max-w-none lg:absolute lg:left-[-350px] lg:w-[700px] xl:w-[460px] xl:mx-80 lg:top-1/2 lg:-translate-y-1/2 z-0 shrink-0 mb-8 lg:mb-0">
+        <div className="w-full max-w-sm lg:max-w-none lg:absolute lg:left-[-350px] lg:w-[700px] xl:w-[460px] xl:mx-77 lg:top-1/2 lg:-translate-y-1/2 z-0 shrink-0 xl:mb-8 lg:mb-0">
           <PrismicNextImage
             field={slice.primary.backside_of_cycle}
             fallbackAlt=""
-            className="w-full h-auto object-contain"
+            className="w-full h-auto object-contain" 
           />
         </div>
 
         {/* Center Content */}
         <div className="flex flex-col items-center justify-between text-center mx-89 gap-7 max-w-[673px] px-4 lg:-translate-y-8">
-          <div className="text-3xl md:text-[50px] font-bold leading-[1.04] xl:text-[50px] -mt-16 text-black tracking-normal w-full">
+          <div className="text-3xl md:text-[50px] font-bold leading-[1.04] xl:text-[50px] xl:-mt-16 text-black tracking-normal w-full">
             <PrismicRichText field={slice.primary.main_text} />
           </div>
 
@@ -59,7 +59,7 @@ const Section2: FC<Section2Props> = ({ slice }) => {
         </div>
 
         {/* Right Image */}
-        <div className="w-full max-w-sm lg:max-w-none lg:absolute lg:left-[1000px] lg:w-[700px] xl:w-[460px] xl:-mx-5 lg:top-1/2 lg:-translate-y-1/2 z-0 shrink-0 mt-8 lg:mt-0">
+        <div className="w-full max-w-sm lg:max-w-none lg:absolute lg:left-[1000px] lg:w-[700px] xl:w-[460px] xl:mx-5 lg:top-1/2 lg:-translate-y-1/2 z-0 shrink-0 mt-8 lg:mt-0">
           <PrismicNextImage
             field={slice.primary.frontside_of_cycle}
             fallbackAlt=""
